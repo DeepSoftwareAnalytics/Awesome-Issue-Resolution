@@ -556,6 +556,7 @@ Based on systematic review of **397 papers and online resources**, this survey e
 - `(2025-02)` **SWE-RL**: SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution [![arXiv](https://img.shields.io/badge/arXiv-paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.18449v2) [![OpenReview](https://img.shields.io/badge/OpenReview-paper-8C1B13?logo=openreview&logoColor=white)](https://openreview.net/forum?id=ULblO61XZ0)
 - `(2025-02)` **SoRFT**: SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning [![arXiv](https://img.shields.io/badge/arXiv-paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.20127v1)
 - `(2024-10)` **OSCA**: Scaling LLM Inference Efficiently with Optimized Sample Compute Allocation [![arXiv](https://img.shields.io/badge/arXiv-paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.22480) [![DOI](https://img.shields.io/badge/DOI-paper-00599C?logo=doi&logoColor=white)](https://aclanthology.org/2025.naacl-long.404/)
+- `(2023-07)` **RLTF**: RLTF: Reinforcement Learning from Unit Test Feedback [![arXiv](https://img.shields.io/badge/arXiv-paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2307.04349) [![OpenReview](https://img.shields.io/badge/OpenReview-paper-8C1B13?logo=openreview&logoColor=white)](https://openreview.net/forum?id=hjYmsV6nXZ)
 
 ### ⚡ Inference-Time Scaling
 
