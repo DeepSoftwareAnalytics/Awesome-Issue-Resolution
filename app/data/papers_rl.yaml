@@ -825,3 +825,12 @@
   links:
     arxiv: https://arxiv.org/abs/2410.22480
     doi: https://aclanthology.org/2025.naacl-long.404/
+- short_name: RLTF
+  title: 'RLTF: Reinforcement Learning from Unit Test Feedback'
+  authors: Jiate Liu, Yiqin Zhu, Kaiwen Xiao, Qiang Fu, Xiao Han, Wei Yang, Deheng Ye
+  year: '2023'
+  venue: Transactions on Machine Learning Research (TMLR) 2023
+  month: 2023-07
+  links:
+    arxiv: https://arxiv.org/abs/2307.04349
+    openreview: https://openreview.net/forum?id=hjYmsV6nXZ
